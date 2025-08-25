@@ -1,0 +1,17 @@
+{
+  "video_path": "HS_Pushups.mp4",
+  "output_video": "pushup_analysis.mp4",
+  "total_frames": 747,
+  "fps": 30.010043521928356,
+  "total_reps": 6,
+  "state_time_seconds": {
+    "unknown": 24.36,
+    "pushup": 0.53
+  },
+  "per_form_counts": {
+    "handstand": 6
+  },
+  "average_scores_by_form": {
+    "handstand": 30.2
+  }
+}
